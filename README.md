@@ -1,196 +1,203 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1720,42:102f3a,100:087f72&height=220&section=header&text=Rama%20Krishna&fontSize=48&fontColor=e6fffb&animation=fadeIn&fontAlignY=36&desc=Engineering%20practical%20software%20for%20real-world%20systems&descAlignY=59&descColor=b8d8d4&descSize=16" width="100%" alt="Rama Krishna — developer profile"/>
+<img src="assets/profile-header.svg" width="100%" alt="Rama Krishna — full-stack developer and systems builder"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=42D6B2&center=true&vCenter=true&width=850&lines=Full-stack+Developer+%7C+Systems+Builder;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Python;Cloudflare+Workers+%C2%B7+D1+%C2%B7+R2;Product+thinking+%C2%B7+Engineering+%C2%B7+Verification)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=42D6B2&center=true&vCenter=true&width=820&lines=Full-stack+Developer+%7C+Systems+Builder;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Python;Cloudflare+Workers+%C2%B7+D1+%C2%B7+R2;Product+engineering+%C2%B7+Applied+AI+%C2%B7+Verification)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shiva31rama-cell.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tirumala-manda-983993336)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tirumalamanda31@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-shiva31rama--cell-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shiva31rama-cell)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shiva31rama-cell.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tirumala-manda-983993336)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tirumalamanda31@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-shiva31rama--cell-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shiva31rama-cell)
 
 </div>
 
 ## About
 
-I’m **Manda Tirumala Shiva Rama Krishna Gupta (Rama)**, a B.Tech Computer Science student and software developer based in India. I work across full-stack applications, cloud-backed business systems, responsive customer experiences and practical automation.
+I’m **Manda Tirumala Shiva Rama Krishna Gupta**, known as **Rama** — a B.Tech Computer Science student and software developer based in India.
 
-I’m interested in the engineering behind useful products: translating operational requirements into clear interfaces, designing reliable data flows, integrating services, validating edge cases and making systems maintainable.
+I work on full-stack applications, cloud-backed business systems, responsive customer experiences and applied-intelligence workflows. I’m particularly interested in the engineering between an idea and a dependable product: understanding the operating context, shaping the data model, defining service boundaries, designing usable interfaces, handling failure paths and verifying behavior.
 
-My work spans business applications, workforce workflows, cyber-safety tooling, travel planning and multilingual digital experiences.
+My project work spans workforce operations, business platforms, cyber-safety, travel planning, multilingual digital catalogues and academic software systems.
 
-> **Understand the real workflow. Design clear system boundaries. Verify what ships.**
+> **Build around the real workflow. Make system boundaries explicit. Verify what ships.**
 
-## Engineering focus
+## Engineering map
 
-| Domain | Areas of work |
+<img src="assets/engineering-map.svg" width="100%" alt="Conceptual map connecting interfaces, application services, data storage and verification."/>
+
+The diagram is a shared engineering model, not a claim that every project uses the same stack. Each repository applies the layers that fit its actual scope.
+
+## Focus areas
+
+| Area | Engineering concerns |
 |---|---|
-| **Application engineering** | React interfaces, TypeScript applications, REST APIs, authentication and role-based workflows |
-| **Cloud systems** | Cloudflare Workers, Pages, D1, R2, environment configuration and deployment |
-| **Data and backend** | MongoDB, SQL, schema design, validation, persistence and reporting |
-| **Product experience** | Responsive design, accessible interactions, multilingual interfaces and PWA behavior |
+| **Full-stack product development** | React interfaces, TypeScript, REST APIs, authentication, roles and domain workflows |
+| **Cloud application infrastructure** | Cloudflare Workers, Pages, D1, R2, environment configuration and deployment |
+| **Data systems** | Relational and document databases, schema design, migrations, validation and reporting |
+| **Product experience** | Responsive UI, accessibility, multilingual content, search and PWA behavior |
 | **Applied intelligence** | AI-assisted user workflows, text classification, information triage and automation |
-| **Quality engineering** | Smoke tests, responsive verification, CI checks, migration discipline and production-readiness reviews |
+| **Quality and operations** | CI, smoke testing, responsive checks, permission boundaries, backups and deployment readiness |
 
 ---
 
 ## Selected systems
 
-A focused selection of projects that demonstrate different engineering problems, architectures and product contexts. Each description reflects the documented repository scope and its current boundaries.
+The projects below are selected for the engineering problems they represent. Descriptions distinguish implemented behavior from configuration requirements, prototypes and known limitations.
 
-### 01 / Kids World Workforce
-**Attendance and workforce operations**
+### 01 — Kids World Workforce
+**Attendance workflows · Location-aware validation · Cloud data**
 
-A workforce-management application built around employee records, operator-led attendance, branch configuration, location-aware validation and reporting.
+A workforce-management application organized around employee records, branch context, operator-led attendance, geofence checks and reporting.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/Repository-kids--world--workforce-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/kids-world-workforce)
+[![Repository](https://img.shields.io/badge/SOURCE-kids--world--workforce-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/kids-world-workforce/tree/feature/production-attendance-implementation)
+[![CI](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/kids-world-workforce/ci.yml?branch=main&style=flat-square&label=main%20CI)](https://github.com/shiva31rama-cell/kids-world-workforce/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers%20%7C%20D1%20%7C%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers%20%2F%20D1%20%2F%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 </div>
 
-- Server-managed sessions and password hashing.
-- Cloudflare D1 for workforce records and R2 for private image evidence.
-- Server-side geofence validation using submitted device coordinates.
-- Attendance evidence and reporting workflows.
+- React 19 and TypeScript application with Nitro server routes on Cloudflare Workers.
+- D1 workforce records, R2 private image evidence and server-managed HTTP-only sessions.
+- PBKDF2-SHA-256 password hashing and server-side Haversine geofence validation.
+- Browser camera and geolocation workflows with exportable attendance reporting.
 
-**Engineering boundary:** the documented implementation captures selfie evidence; it does not implement automated facial identity matching or liveness detection. Device coordinates are not tamper-proof. Production readiness requires configured bindings, migrations, security checks and real-device verification.
+**Implementation boundary:** the production-oriented implementation is maintained on the **feature/production-attendance-implementation branch**; the default **main** branch preserves the earlier demo. The documented attendance flow captures selfie evidence and validates submitted coordinates. It does **not** implement automated face identity matching or liveness detection, and device GPS is not tamper-proof. Deployment readiness requires environment, migration, security and real-device verification.
 
-[Source & setup](https://github.com/shiva31rama-cell/kids-world-workforce)
+[Implementation status](https://github.com/shiva31rama-cell/kids-world-workforce/blob/feature/production-attendance-implementation/docs/IMPLEMENTATION-STATUS.md) · [Client prerequisites](https://github.com/shiva31rama-cell/kids-world-workforce/blob/feature/production-attendance-implementation/docs/CLIENT-PREREQUISITES.md)
 
-### 02 / SRI HASH Jewellers
-**Dynamic business showcase and owner workspace**
+### 02 — SRI HASH Jewellers
+**Business platform · Owner workspace · Dynamic content**
 
-A two-surface business application: a read-only public jewellery showcase and an authenticated owner workspace for managing catalogue content, brand assets and operational workflows.
+A business application with a read-only public jewellery showcase and a separate authenticated owner workspace for brand, catalogue, media and business operations.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/Repository-sri--hash--jewellers-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/sri-hash-jewellers)
+[![Repository](https://img.shields.io/badge/SOURCE-sri--hash--jewellers-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/sri-hash-jewellers)
 [![Validation](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/sri-hash-jewellers/validate.yml?branch=main&style=flat-square&label=validation)](https://github.com/shiva31rama-cell/sri-hash-jewellers/actions/workflows/validate.yml)
-[![Integration](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/sri-hash-jewellers/pages-d1-integration.yml?branch=main&style=flat-square&label=Worker%20%2B%20D1)](https://github.com/shiva31rama-cell/sri-hash-jewellers/actions/workflows/pages-d1-integration.yml)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers%20%7C%20D1%20%7C%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+[![Worker + D1](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/sri-hash-jewellers/pages-d1-integration.yml?branch=main&style=flat-square&label=Worker%20%2B%20D1)](https://github.com/shiva31rama-cell/sri-hash-jewellers/actions/workflows/pages-d1-integration.yml)
+[![Responsive](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/sri-hash-jewellers/responsive-smoke.yml?branch=main&style=flat-square&label=responsive)](https://github.com/shiva31rama-cell/sri-hash-jewellers/actions/workflows/responsive-smoke.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/sri-hash-jewellers/codeql.yml?branch=main&style=flat-square&label=CodeQL)](https://github.com/shiva31rama-cell/sri-hash-jewellers/actions/workflows/codeql.yml)
 
 </div>
 
-- Public catalogue, approved gallery content and owner-managed business profile.
-- Private owner session boundary for protected mutations.
-- Jewellery catalogue, media management and customer billing workflows.
-- Multi-metal calculations and bill snapshots designed around business data.
+- Public catalogue, published gallery and owner-managed business profile and branding.
+- Authenticated owner operations for designs, media, services, locations and business records.
+- Owner-recorded custom orders and customer stories, precious-metal rate references and bill creation.
+- Bill snapshots preserve relevant brand details at the time of issue.
 
-**Product boundary:** customer-facing pages are read-only; customer communication uses owner-configured direct channels. Public booking, appointment, checkout and feedback submissions are not part of the customer experience. Media operations depend on correctly configured storage bindings.
+**Product boundary:** the customer website is a read-only showcase. It does not provide public booking, appointment, enquiry, checkout or payment submissions. Customers use owner-configured direct contact and social channels. Owner-side records do not turn the public site into a booking workflow.
 
-[Source](https://github.com/shiva31rama-cell/sri-hash-jewellers) · [Technical documentation](https://github.com/shiva31rama-cell/sri-hash-jewellers/tree/main/docs)
+[Technical documentation](https://github.com/shiva31rama-cell/sri-hash-jewellers/tree/main/docs) · [Product scope](https://github.com/shiva31rama-cell/sri-hash-jewellers/blob/main/docs/PRODUCT_SCOPE.md)
 
-### 03 / CyberRakshak
-**Cyber-safety learning and incident triage**
+### 03 — CyberRakshak
+**Cyber-safety education · Message and URL triage · Incident workflows**
 
-A cyber-safety application that combines educational workflows with cautious analysis of suspicious messages, URLs and incident reports.
+A cyber-safety application that combines learning resources with guided analysis of suspicious messages, URLs and reported incidents.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/Repository-CyberRakshak-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/CyberRakshak)
+[![Repository](https://img.shields.io/badge/SOURCE-CyberRakshak-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/CyberRakshak)
+[![CI](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/CyberRakshak/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/shiva31rama-cell/CyberRakshak/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React%20%2B%20Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 </div>
 
-- Cyber-awareness lessons and quizzes.
-- AI-assisted guidance with deterministic fallback behavior.
-- Message and URL triage, incident guidance and reporting workflows.
-- Express API, validation layer and MongoDB-backed report data.
+- Cyber-awareness learning modules and quizzes.
+- Guided message and URL analysis with cautious, evidence-based language.
+- Incident assistance, scam-report workflows, authentication and feedback.
+- Express backend with validation, service boundaries and MongoDB report persistence.
 
-**Trust boundary:** URL analysis is heuristic; it does not visit destinations or query a live reputation service. Results are guidance, not a definitive fraud or safety determination. The repository documents CI checks and the limits of live database verification.
+**Trust boundary:** URL analysis is heuristic; it does not visit the destination or query a live reputation service. The application provides educational guidance, not a definitive fraud verdict or a substitute for official reporting channels. The repository documents CI coverage and the limits of live database verification.
 
-[Source](https://github.com/shiva31rama-cell/CyberRakshak) · [Security notes](https://github.com/shiva31rama-cell/CyberRakshak/blob/main/docs/SECURITY.md)
+[Security model](https://github.com/shiva31rama-cell/CyberRakshak/blob/main/docs/SECURITY.md) · [AI workflow](https://github.com/shiva31rama-cell/CyberRakshak/blob/main/docs/AI_WORKFLOW.md) · [Source](https://github.com/shiva31rama-cell/CyberRakshak)
 
-### 04 / TripMate AI
-**Travel planning with explicit data provenance**
+### 04 — TripMate AI
+**Travel planning · Provider boundaries · Data provenance**
 
-A travel-planning application foundation for itinerary building, destination exploration, local discovery and budget organization.
+A travel-planning application foundation for itinerary organization, destination exploration, local discovery and transparent budget planning.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/Repository-Tripmate--ai-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/Tripmate-ai)
+[![Repository](https://img.shields.io/badge/SOURCE-Tripmate--ai-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/Tripmate-ai)
+[![CI](https://img.shields.io/github/actions/workflow/status/shiva31rama-cell/Tripmate-ai/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/shiva31rama-cell/Tripmate-ai/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Maps](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
 
 </div>
 
-- Trip inputs, itinerary timelines and budget breakdowns.
-- Guest and account-based trip flows, where configured.
-- Local discovery and route context using map data.
-- Explicit distinctions between live, estimated, demo and unavailable information.
+- Trip inputs, itinerary timeline previews and estimated-budget breakdowns.
+- Guest and Supabase-backed account flows when configured.
+- Destination and nearby-place discovery, map context and route information.
+- Explicit separation of live, verified, estimated, demo and unavailable data.
 
-**Data boundary:** provider-backed fares, booking inventory and availability must not be represented as live without a verified provider response. The repository separates static knowledge, verified snapshots, live data, estimates and unavailable values.
+**Data boundary:** fares, booking inventory and provider availability must not be represented as live without a verified provider response. Static knowledge, source-backed snapshots, live results and estimates are treated as different data classes.
 
-[Source](https://github.com/shiva31rama-cell/Tripmate-ai)
+[Product principles and roadmap](https://github.com/shiva31rama-cell/Tripmate-ai#product-principles) · [Source](https://github.com/shiva31rama-cell/Tripmate-ai)
 
-### 05 / Digital menu systems
-**Structured content, multilingual UX and progressive web apps**
+### 05 — Digital menu systems
+**Multilingual product experience · Structured data · PWA**
 
-A family of restaurant and catalogue experiences built around searchable menus, mobile-first navigation, language support and maintainable menu data.
+A group of restaurant catalogue experiences focused on usable mobile navigation, bilingual content, predictable menu data and installable web-app behavior.
 
 <div align="center">
 
-[![Biryani Spot](https://img.shields.io/badge/Biryani%20Spot-113%20items%20%7C%2013%20categories-167B67?style=flat-square)](https://github.com/shiva31rama-cell/Biryani-Spot-Digital-Menu)
-[![7 Senses](https://img.shields.io/badge/7%20Senses-251%20rows%20%7C%2032%20categories-C18A3D?style=flat-square)](https://github.com/shiva31rama-cell/7-senses-multi-cusine-restaurant)
+[![Biryani Spot](https://img.shields.io/badge/Biryani%20Spot-113%20items%20%2F%2013%20categories-167B67?style=flat-square)](https://github.com/shiva31rama-cell/Biryani-Spot-Digital-Menu)
+[![7 Senses](https://img.shields.io/badge/7%20Senses-251%20rows%20%2F%2032%20categories-C18A3D?style=flat-square)](https://github.com/shiva31rama-cell/7-senses-multi-cusine-restaurant)
 [![Vemparaju](https://img.shields.io/badge/Vemparaju-Bilingual%20PWA-276A8B?style=flat-square)](https://github.com/shiva31rama-cell/Vemparaju-gari-vantillu)
 
 </div>
 
-- Canonical menu datasets separated from UI rendering.
-- English and Telugu-script presentation.
-- Search, category navigation and dietary filters.
-- PWA installation metadata and offline app-shell behavior where implemented.
-- Owner-confirmation boundaries for prices, ingredients, allergens and contact information.
+- **Biryani Spot:** 113 menu entries across 13 categories, English/Telugu-script display, search, dietary filters, Half/Full options and PWA/offline app-shell support.
+- **7 Senses:** static bilingual menu with 251 listed rows across 32 categories, predictive search, dietary filters, signature-dish discovery and four selectable themes.
+- **Vemparajugari Vantillu:** restaurant and pickle catalogue under one brand, Telugu/English navigation, search, item details and offline app-shell fallback.
 
-**Scope boundary:** these repositories are digital-menu/catalogue experiences. Do not infer online ordering, payment processing or a live order backend unless a specific repository documents and verifies those features.
+**Scope boundary:** these repositories document digital menu/catalogue experiences, not a shared ordering platform. The 7 Senses implementation is static and does not include online ordering, payment or an admin backend. Business-supplied prices, contact details, ingredients and assets require owner confirmation before publication.
 
-[ Biryani Spot repository ](https://github.com/shiva31rama-cell/Biryani-Spot-Digital-Menu) · [ 7 Senses repository ](https://github.com/shiva31rama-cell/7-senses-multi-cusine-restaurant) · [ Vemparaju repository ](https://github.com/shiva31rama-cell/Vemparaju-gari-vantillu)
+[Biryani Spot](https://github.com/shiva31rama-cell/Biryani-Spot-Digital-Menu) · [7 Senses](https://github.com/shiva31rama-cell/7-senses-multi-cusine-restaurant) · [Vemparaju](https://github.com/shiva31rama-cell/Vemparaju-gari-vantillu)
 
-### 06 / HostelHub — HRMS
-**Hostel operations and maintenance analytics**
+### 06 — HostelHub / HRMS
+**Hostel operations · REST services · Applied machine learning**
 
-A full-stack educational system combining a Flutter client, REST API, MongoDB persistence and a Python machine-learning service.
+A full-stack academic system combining a Flutter application, Node/Express API, MongoDB persistence and a Python service for maintenance-ticket classification and analytics.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/Repository-HRMS-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/HRMS)
+[![Repository](https://img.shields.io/badge/SOURCE-HRMS-181717?style=flat-square&logo=github)](https://github.com/shiva31rama-cell/HRMS)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 </div>
 
-- Role-aware flows for students, wardens and administrators.
-- Room allocation, maintenance requests and notices.
-- TF-IDF text features and Multinomial Naive Bayes for suggested maintenance classification.
-- Held-out evaluation, class-level metrics and confusion-matrix reporting.
+- Role-aware student, warden and administrator workflows.
+- Room/bed allocation, maintenance requests and hostel notices.
+- TF-IDF features with Multinomial Naive Bayes for suggested maintenance category and priority.
+- Held-out evaluation with class-level metrics and confusion matrices.
 
-**Evaluation boundary:** the ML component is a support signal for maintenance classification, not a substitute for human review. Its training/evaluation data and methodology are documented in the repository.
+**Evaluation boundary:** the repository uses a synthetic labelled dataset for its ML exercise. Predictions are suggestions for staff review, not authoritative decisions about maintenance urgency.
 
-[Source](https://github.com/shiva31rama-cell/HRMS) · [Project documentation](https://github.com/shiva31rama-cell/HRMS/tree/main/docs)
+[Project documentation](https://github.com/shiva31rama-cell/HRMS/tree/main/docs) · [Source](https://github.com/shiva31rama-cell/HRMS)
 
 ---
 
-## More work
+## Additional work
 
-| Project | Focus | Repository |
+| Project | Technical focus | Current scope |
 |---|---|---|
-| **Pharmacy Inventory Management** | Batch-level inventory, expiry tracking, supplier and stock-movement audit prototype | [PIM](https://github.com/shiva31rama-cell/PIM) |
-| **Smart Reminder** | React reminder interface prototype with multilingual preferences and voice-input components | [smart-reminder](https://github.com/shiva31rama-cell/smart-reminder) |
-| **7 Senses / Restaurant workflows** | Static menu and customer-facing restaurant experiences | [7 Senses](https://github.com/shiva31rama-cell/7-senses-multi-cusine-restaurant) |
-| **DSA pattern practice** | Structured problem-solving and algorithm practice | [LeetCode patterns](https://github.com/shiva31rama-cell/Leetcode-problems-of-different-patterns) |
-| **LabHub and coursework** | Academic exercises and lab implementations | [FSD LabHub](https://github.com/shiva31rama-cell/fsd-labhub) |
+| [Pharmacy Inventory Management](https://github.com/shiva31rama-cell/PIM) | Node.js, Express, MongoDB, role-based access, batch and stock-movement records | Educational inventory prototype; not a dispensing, billing or regulatory-compliance system |
+| [Smart Reminder](https://github.com/shiva31rama-cell/smart-reminder) | React, onboarding, Telugu/English resources, browser storage and voice-input components | Frontend prototype; backend and persistent cloud integration remain incomplete |
+| [DSA pattern practice](https://github.com/shiva31rama-cell/Leetcode-problems-of-different-patterns) | Data structures, algorithms and problem-solving patterns | Ongoing practice repository |
+| [FSD LabHub](https://github.com/shiva31rama-cell/fsd-labhub) | Coursework organization and lab exercises | Academic repository |
 
 ---
 
-## Technology stack
+## Technology toolbox
 
 <div align="center">
 
@@ -200,6 +207,7 @@ A full-stack educational system combining a Flutter client, REST API, MongoDB pe
 ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
 ![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
@@ -207,28 +215,43 @@ A full-stack educational system combining a Flutter client, REST API, MongoDB pe
 
 </div>
 
-### Engineering workflow
+| Layer | Tools and technologies |
+|---|---|
+| Client | React, TypeScript, JavaScript, HTML, CSS, Flutter |
+| Services | Node.js, Express, Python, FastAPI, REST APIs |
+| Data | Cloudflare D1, MongoDB, browser storage |
+| Cloud | Cloudflare Workers, Pages, R2, Wrangler |
+| Quality | GitHub Actions, Playwright, smoke tests, responsive checks |
+| Practices | Schema migrations, input validation, session security, environment separation, deployment documentation |
 
-- **Frontend:** component-driven interfaces, route flows, responsive layouts and browser APIs.
-- **Backend:** REST boundaries, request validation, authentication and authorization.
-- **Persistence:** relational and document databases, migrations and data integrity.
-- **Cloud:** Worker-based services, static hosting, object storage and runtime configuration.
-- **Verification:** automated checks, smoke tests, responsive tests and deployment-specific validation.
-- **Operations:** environment separation, secret handling, backups, migration rehearsal and handover notes.
+## How I approach engineering
 
-## Engineering principles
+**01 — Understand the domain.** Identify users, operating conditions, business rules and failure cases before choosing the implementation.
 
-1. **Model the actual domain.** Keep business rules and canonical data separate from presentation.
-2. **Make boundaries explicit.** Separate public and private operations, user permissions, provider data and application-owned state.
-3. **Design for failure.** Account for unavailable APIs, denied permissions, weak networks and incomplete configuration.
-4. **Verify claims.** A passing local build is not proof of production behavior; test the deployed system and real device paths.
-5. **Document limitations.** Make it clear what is implemented, what depends on configuration and what remains planned.
+**02 — Define boundaries.** Keep UI, API, persistence, authorization and external-provider responsibilities explicit.
+
+**03 — Build for real usage.** Consider denied permissions, unavailable services, weak networks, invalid input, data ownership and recovery paths.
+
+**04 — Verify behavior.** Separate static checks, automated tests, integration evidence and real-device validation. One passing build is not proof of production readiness.
+
+**05 — Document the truth.** State what works, what needs configuration, what is estimated and what remains outside the current scope.
 
 ## Current interests
 
-Cloud-native applications · AI-assisted product workflows · systems design · applied machine learning · developer tooling · practical research · hackathons · software/hardware projects.
+Cloud-native applications · product engineering · applied machine learning · AI-enabled workflows · data provenance · developer tooling · software/hardware projects · hackathons.
 
-I’m interested in collaborating on products and engineering problems where clear requirements, thoughtful implementation and measurable outcomes matter.
+I’m interested in meaningful collaboration, practical research and engineering problems where clear requirements and measurable outcomes matter.
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shiva31rama-cell&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&bg_color=0D1117&title_color=42D6B2&icon_color=42D6B2&text_color=C9D1D9" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva31rama-cell&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=42D6B2&text_color=C9D1D9&langs_count=8" alt="Most used public repository languages"/>
+
+</div>
+
+<sub>These cards are generated from public GitHub activity and repository language metadata. They are dynamic summaries, not measures of engineering quality.</sub>
 
 ## Connect
 
@@ -239,7 +262,5 @@ I’m interested in collaborating on products and engineering problems where cle
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tirumalamanda31@gmail.com)
 
 **Build thoughtfully. Measure honestly. Improve continuously.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087f72,50:102f3a,100:0b1720&height=110&section=footer" width="100%" alt=""/>
 
 </div>
