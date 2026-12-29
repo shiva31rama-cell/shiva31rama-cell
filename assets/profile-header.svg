@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Rama Krishna — Software Developer and Systems Builder</title>
+  <desc id="desc">A dark graphite and deep teal technical banner with a geometric system map motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08131b"/>
+      <stop offset=".52" stop-color="#102b34"/>
+      <stop offset="1" stop-color="#0b4d48"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#42d6b2"/>
+      <stop offset="1" stop-color="#b1f4d8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".82" cy=".5" r=".55">
+      <stop offset="0" stop-color="#18a58d" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#18a58d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#c9fff0" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+  <circle cx="1010" cy="170" r="125" fill="#28c6a2" opacity=".10" filter="url(#soft)"/>
+  <path d="M0 284C170 246 288 323 453 282S744 219 898 258s217 43 302 3" fill="none" stroke="#6ae6c1" stroke-opacity=".18" stroke-width="1.5"/>
+  <path d="M0 301C180 270 295 337 472 300s289-61 434-30 226 45 294 17" fill="none" stroke="#6ae6c1" stroke-opacity=".10" stroke-width="1"/>
+  <g fill="none" stroke="#5de0bb" stroke-opacity=".52" stroke-width="1.5">
+    <path d="M826 83h70v44h62"/>
+    <path d="M826 170h112"/>
+    <path d="M826 257h70v-44h62"/>
+    <path d="M958 127v86"/>
+    <path d="M958 170h75"/>
+    <path d="M1033 170h55v-46h49"/>
+    <path d="M1033 170h55v46h49"/>
+  </g>
+  <g fill="#102a32" stroke="#52dabb" stroke-width="1.5">
+    <rect x="785" y="64" width="82" height="38" rx="9"/>
+    <rect x="785" y="151" width="82" height="38" rx="9"/>
+    <rect x="785" y="238" width="82" height="38" rx="9"/>
+    <rect x="920" y="108" width="76" height="38" rx="9"/>
+    <rect x="920" y="194" width="76" height="38" rx="9"/>
+    <rect x="1078" y="105" width="86" height="38" rx="9"/>
+    <rect x="1078" y="197" width="86" height="38" rx="9"/>
+  </g>
+  <g fill="#c8f8e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="middle">
+    <text x="826" y="87">CLIENT</text>
+    <text x="826" y="174">SERVICE</text>
+    <text x="826" y="261">DATA</text>
+    <text x="958" y="131">POLICY</text>
+    <text x="958" y="217">TEST</text>
+    <text x="1121" y="128">DEPLOY</text>
+    <text x="1121" y="220">OBSERVE</text>
+  </g>
+  <g fill="#5ce0ba">
+    <circle cx="896" cy="83" r="3"/><circle cx="896" cy="257" r="3"/><circle cx="1033" cy="170" r="3"/>
+  </g>
+  <g transform="translate(74 64)">
+    <text x="0" y="18" fill="#6ce5c3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3">SOFTWARE ENGINEERING / PRODUCT SYSTEMS</text>
+    <text x="0" y="105" fill="#f1fbf7" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="58" font-weight="750" letter-spacing="-2">RAMA KRISHNA</text>
+    <rect x="2" y="127" width="74" height="4" rx="2" fill="url(#accent)"/>
+    <text x="0" y="177" fill="#d2e7e2" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="21" font-weight="500">Full-stack developer · Systems builder</text>
+    <text x="0" y="213" fill="#9ebdb7" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="15">From clear requirements to reliable, testable software.</text>
+  </g>
+  <text x="74" y="310" fill="#76a99e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">REACT  /  TYPESCRIPT  /  NODE  /  PYTHON  /  CLOUDFLARE</text>
+</svg>
